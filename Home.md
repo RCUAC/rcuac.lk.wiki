@@ -1,1 +1,1 @@
-Welcome to the rcuac.lk wiki!
+Welcome to the Student swimming record management project for the Royal College Union, Colombo.
